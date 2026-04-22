@@ -172,11 +172,11 @@ The Unlayer editor fully syncs with Filament's dark mode toggle:
 
 ## 📋 Requirements
 
-| Dependency | Version |
-|---|---|
-| PHP | `^8.2` |
-| Laravel | `^11.0` or `^12.0` |
-| Filament | `^4.0` or `^5.0` |
+| Dependency | Version                     |
+|---|-----------------------------|
+| PHP | `^8.2`                      |
+| Laravel | `^11.0` or `^12.0`, `^13.0` |
+| Filament | `^4.0` or `^5.0`            |
 
 ---
 
